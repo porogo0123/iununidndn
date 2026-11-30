@@ -1,22 +1,10 @@
 {
-  "version": "3.2.3",
+  "version": "3.2.4",
   "packages": [
     {
       "name": "app",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.3/MSTControl_app_3.2.3.zip",
-      "sha256": "sha256:6bc363708d904cbd1b38253249c56eb218b6a11ca0ee0d4f99a9364b9e12f16b"
-    },
-    {
-      "name": "internal_1",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.3/MSTControl_internal_1_3.2.3.zip",
-      "sha256": "sha256:68513a9121b66c882f81f81547b70ff0afc3dd7aaa039ec465dd52b1d26786cf",
-      "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
-    },
-    {
-      "name": "internal_2",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.3/MSTControl_internal_2_3.2.3.zip",
-      "sha256": "sha256:7e182dabae4ed3814d4a65c16525f8b98f1c306bf434823340f52cb37075b84d",
-      "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
+      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.4/MSTControl_app_3.2.4.zip",
+      "sha256": "sha256:90cb2f02d14a2cf961da8426da5fcc4098d8020548cb60011e6f25cfede6a8fe"
     }
   ],
   "full_base": {
@@ -30,17 +18,15 @@
       {
         "name": "internal_1",
         "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.3/MSTControl_internal_1_3.2.3.zip",
-        "sha256": "sha256:68513a9121b66c882f81f81547b70ff0afc3dd7aaa039ec465dd52b1d26786cf",
-        "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
+        "sha256": "sha256:68513a9121b66c882f81f81547b70ff0afc3dd7aaa039ec465dd52b1d26786cf"
       },
       {
         "name": "internal_2",
         "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.3/MSTControl_internal_2_3.2.3.zip",
-        "sha256": "sha256:7e182dabae4ed3814d4a65c16525f8b98f1c306bf434823340f52cb37075b84d",
-        "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
+        "sha256": "sha256:7e182dabae4ed3814d4a65c16525f8b98f1c306bf434823340f52cb37075b84d"
       }
     ],
     "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
   },
-  "notes": "Update MST Control 3.2.3"
+  "notes": "Update MST Control 3.2.4"
 }
