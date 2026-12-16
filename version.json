@@ -1,10 +1,10 @@
 {
-  "version": "3.2.4",
+  "version": "3.2.5",
   "packages": [
     {
       "name": "app",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.4/MSTControl_app_3.2.4.zip",
-      "sha256": "sha256:90cb2f02d14a2cf961da8426da5fcc4098d8020548cb60011e6f25cfede6a8fe"
+      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.5/MSTControl_app_3.2.5.zip",
+      "sha256": "sha256:cffb9f8c6799f4d27e3335f50a48b9b789abe6d4824224a1f0f6f38df905fda0"
     }
   ],
   "full_base": {
@@ -28,5 +28,5 @@
     ],
     "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
   },
-  "notes": "Update MST Control 3.2.4"
+  "notes": "MST Control 3.2.5 app-only patch"
 }
