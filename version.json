@@ -3,8 +3,8 @@
   "packages": [
     {
       "name": "app",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.5/MSTControl_app_3.2.5.zip",
-      "sha256": "sha256:cffb9f8c6799f4d27e3335f50a48b9b789abe6d4824224a1f0f6f38df905fda0"
+      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.5-r2/MSTControl_app_3.2.5.zip",
+      "sha256": "sha256:6d21356dbf960d0c064ec1f02dd4d524ee3d0ee8d4e3fd721420c09ec16a26de"
     }
   ],
   "full_base": {
@@ -28,5 +28,5 @@
     ],
     "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
   },
-  "notes": "MST Control 3.2.5 app-only patch"
+  "notes": "MST Control 3.2.5 app-only rebuild: Use Essence records the cooldown without game input."
 }
