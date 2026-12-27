@@ -3,8 +3,8 @@
   "packages": [
     {
       "name": "app",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.5-r2/MSTControl_app_3.2.5.zip",
-      "sha256": "sha256:6d21356dbf960d0c064ec1f02dd4d524ee3d0ee8d4e3fd721420c09ec16a26de"
+      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.5-r3/MSTControl_app_3.2.5.zip",
+      "sha256": "sha256:5fa19798b94d6edc0f3030c8c60ec6b00d722b138ba96d2f5fd3b66a2bc42790"
     }
   ],
   "full_base": {
