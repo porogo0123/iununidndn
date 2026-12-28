@@ -1,10 +1,10 @@
 {
-  "version": "3.2.6",
+  "version": "3.2.7",
   "packages": [
     {
       "name": "app",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.6/MSTControl_app_3.2.6.zip",
-      "sha256": "sha256:425b2e90016f6e22c08aefc6bb2204983ff69d6d16a1faab330d4babfb81cc02"
+      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.7/MSTControl_app_3.2.7.zip",
+      "sha256": "sha256:7fe352f268ad8337663900abea90ef258bc48d8b6350c72efd468be6888e0135"
     }
   ],
   "full_base": {
@@ -28,5 +28,5 @@
     ],
     "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
   },
-  "notes": "MST Control 3.2.6: fixes the Extract Familiar confirmation step."
+  "notes": "MST Control 3.2.7: fixes Extract Familiar getting stuck after Select All."
 }
