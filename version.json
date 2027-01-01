@@ -1,10 +1,10 @@
 {
-  "version": "3.2.8",
+  "version": "3.2.9",
   "packages": [
     {
       "name": "app",
-      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.8/MSTControl_app_3.2.8.zip",
-      "sha256": "sha256:5a3735051a890d5913e14c5192f6dc5c6fadff7ee3937bc27d67cad11ef18b86"
+      "url": "https://github.com/porogo0123/iununidndn/releases/download/v3.2.9/MSTControl_app_3.2.9.zip",
+      "sha256": "sha256:c34e4c74abe6df0c6788a60d50ae2e38c02d0b955f2d55fa989ebaecc0bfdb87"
     }
   ],
   "full_base": {
@@ -28,5 +28,5 @@
     ],
     "internal_fingerprint": "8ec1549ae39bac719a9edecf380bf9da28af87056eb090f450ff8de54f5613fe"
   },
-  "notes": "MST Control 3.2.8 requires Administrator permission.\n\nIf updating from 3.2.7 or earlier, reopen the old app with Run as administrator before clicking Update. If the files were already installed and the app did not reopen, open MST Control manually and approve UAC."
+  "notes": "Fixes Windows Access is denied when launching MST Control after an update. If affected, run the new MSTControlSetup.exe and install over your existing folder."
 }
